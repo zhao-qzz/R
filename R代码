@@ -1,6 +1,13 @@
 #一键清空
+cat("\014")
 
+
+#国内镜像（提高速度）
+tools —— global options —— packages —— 清华
+chooseBioCmirrors()     #得到地区编号，选择中国编号（Selection: ）
 
 #准备包
 install.packages("")
 library()
+
+#
