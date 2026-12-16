@@ -3,11 +3,44 @@ cat("\014")
 
 
 #国内镜像（提高速度）
-tools —— global options —— packages —— 清华
+#步骤：tools —— global options —— packages —— 清华
 chooseBioCmirrors()     #得到地区编号，选择中国编号（Selection: ）
 
 #准备包
 install.packages("")
 library()
 
-#
+==========读取数据==========
+#查看数据所在位置
+getwd()               #查看当前工作目录（读写文件默认都在这个文件夹下）
+setwd("文件夹路径")   #数据不在默认路径，则需要修改路径，注意斜杠方向用\
+
+#读取txt
+c <- read.table("实际文件名.txt", sep = "\t", header = TRUE, row.names = 1, check.names = FALSE)
+#c表示默认原始数据名称；sep="\t"表示按Tab分隔；row.names=1 表示第一列作为行名；header=TRUE 表示第一行作为列名；check.names=FALSE 防止列名里的特殊符号被自动改成点号
+
+head(c)    #查看读入的数据是否正确
+
+a <- c     #将原始数据名称"c"重命名为"a"
+
+#读取
+==========综上所述==========
+
+==========输出数据==========
+#输出txt
+write.table(环境中数据名称, "自己取文件名.txt", sep = "\t", row.names = TRUE, col.names = TRUE)
+#sep="\t"表示用制表符分隔，row.names=T保留行名，col.names=T保留列名
+
+#输出csv
+write.csv(环境中数据名称, file = "自己取文件名.csv")
+
+
+
+
+
+
+
+
+
+
+==========综上所述==========
