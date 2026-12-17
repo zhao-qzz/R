@@ -1,1 +1,9 @@
+#准备包（haven用于读取SPSS、Stata等格式数据）
+install.packages(haven)
+library(haven) 
+
+#读取数据
+
+
+
 
