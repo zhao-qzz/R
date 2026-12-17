@@ -25,7 +25,6 @@ c <- read.table("实际文件名.txt", sep = "\t", header = TRUE, row.names = 1,
 head(c)    #在console中，直接查看读入的数据是否正确（通用）
 a <- c     #间接更改数据集名称，将"c"重命名为"a"（通用）
 
-
 #读取csv
 c <- read.csv("实际文件名.csv", row.names = 1)
 #c表示读取的数据集名称，可以直接更改；row.names=1表示将第一列作为行名
