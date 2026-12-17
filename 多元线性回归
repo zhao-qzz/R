@@ -3,6 +3,7 @@ install.packages(haven)
 library(haven) 
 
 #读取数据
+直接右上角 browse
 
 
 
